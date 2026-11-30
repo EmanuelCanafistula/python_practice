@@ -11,7 +11,7 @@ for i in range(12):
 
 # Minha segunda versão da sequência de Fibonacci
 def fibonacci(n):
-    # Escreva o código aqui
+    
     if n == 1:
         return 0
     elif n == 2:
